@@ -1,0 +1,51 @@
+:root {
+  --stone-canvas: #f4f3f0;
+  --stone-surface: #fbfbfa;
+  --stone-muted: #e9e7e2;
+  --stone-warm: #f1ece6;
+  --graphite-deep: #15171a;
+  --graphite-panel: #1d2025;
+  --graphite-border: rgba(244, 243, 240, 0.14);
+
+  --ink-main: #16181c;
+  --ink-body: #3c4149;
+  --ink-quiet: #5a616c;
+  --ink-light: #f4f3f0;
+  --ink-light-muted: #c2c6ce;
+
+  --vermilion: #c93d14;
+  --vermilion-bright: #e34b1d;
+  --vermilion-deep: #a32f0d;
+  --vermilion-tint: #fae9e3;
+  --vermilion-on-dark: #f26135;
+
+  --line-hair: #dcd9d2;
+  --line-mid: #c5c1b8;
+
+  --state-ok: #1f5c40;
+  --state-ok-bg: #e4f2eb;
+  --state-err: #a82b24;
+  --state-err-bg: #fbe9e8;
+
+  --font-display: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --elev-subtle: 0 10px 28px -20px rgba(21, 23, 26, 0.24);
+  --elev-card: 0 18px 42px -24px rgba(21, 23, 26, 0.28);
+
+  --ease-clinic: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 180ms;
+  --t-base: 320ms;
+  --t-reveal: 580ms;
+
+  --wrap-max: 1220px;
+  --gutter: clamp(16px, 3vw, 36px);
+  --bar-h: 74px;
+}

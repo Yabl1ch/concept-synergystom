@@ -1,0 +1,1168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Синергия+Стом — стоматология в Москве у м. Электрозаводская</title>
+  <meta name="description" content="Клиника функциональной и эстетической стоматологии Синергия+Стом в Москве на Большой Почтовой, 28, корп. 6. Имплантация, микроскоп, цифровое 3D-сканирование Primescan и открытый прайс.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <header class="site-bar">
+    <div class="wrap site-bar__inner">
+      <a class="brand-mark" href="#opening" aria-label="Синергия+Стом — к началу страницы">
+        <span class="brand-mark__emblem" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none">
+            <path d="M16 22C16 18.2 19.2 15 23.2 15H32V21.5H23.8C22.7 21.5 22 22.2 22 23.2C22 24.2 22.8 24.8 24 25.1L29.1 26.5C33.7 27.8 36 30.6 36 35C36 40.2 32.1 43.8 26.1 43.8H16V37.3H25.7C27.6 37.3 28.8 36.4 28.8 35.1C28.8 34 27.9 33.2 26.1 32.7L21.3 31.4C17.8 30.3 16 27.3 16 22Z" fill="#F4F3F0"/>
+            <path d="M44 21V30H53V36.5H44V45.5H37.5V36.5H28.5V30H37.5V21H44Z" fill="#F26135"/>
+          </svg>
+        </span>
+        <span class="brand-mark__copy">
+          <span class="brand-mark__name">Синергия+Стом</span>
+          <span class="brand-mark__sub">м. Электрозаводская</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Разделы страницы">
+        <a class="site-nav__link" href="#directions">Направления</a>
+        <a class="site-nav__link" href="#ledger">Прайс</a>
+        <a class="site-nav__link" href="#team">Врачи</a>
+        <a class="site-nav__link" href="#cases">Работы</a>
+        <a class="site-nav__link" href="#protocols">Оснащение</a>
+        <a class="site-nav__link" href="#visit">Контакты</a>
+      </nav>
+
+      <div class="site-bar__actions">
+        <a class="bar-phone" href="tel:+74951656069" aria-label="Позвонить в клинику +7 (495) 165-60-69">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="bar-phone__label">+7 (495) 165-60-69</span>
+        </a>
+        <a class="bar-cta" href="#visit">Выбрать время</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню навигации" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="drawer__backdrop" id="drawer-backdrop"></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Навигация по клинике">
+      <div class="drawer__top">
+        <span class="drawer__title">Синергия+Стом</span>
+        <button class="drawer__close" id="drawer-close" type="button" aria-label="Закрыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <nav class="drawer__links" aria-label="Мобильное меню">
+        <a class="drawer__link" href="#directions">Направления лечения</a>
+        <a class="drawer__link" href="#ledger">Прайс и расчёт визита</a>
+        <a class="drawer__link" href="#team">Врачи клиники</a>
+        <a class="drawer__link" href="#cases">Фото клинических работ</a>
+        <a class="drawer__link" href="#protocols">Оборудование и ответы</a>
+        <a class="drawer__link" href="#visit">Запись и схема проезда</a>
+      </nav>
+      <div class="drawer__meta">
+        <span>г. Москва, Большая Почтовая, д. 28, корп. 6</span>
+        <span>Пн–Вс: 9:00–21:00</span>
+        <a class="drawer__phone" href="tel:+74951656069">+7 (495) 165-60-69</a>
+        <a class="btn btn--primary" href="#visit">Выбрать время приёма</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="opening" id="opening">
+      <div class="wrap opening__grid">
+        <div class="opening__content reveal-block">
+          <div class="opening__eyebrow">
+            <span class="opening__eyebrow-accent">ЖК «Резиденция Архитекторов»</span>
+            <span>Большая Почтовая, 28, корп. 6 · Пн–Вс 9:00–21:00</span>
+          </div>
+          <h1 class="opening__title">Функциональная стоматология с понятным планом и открытыми ценами</h1>
+          <p class="opening__desc">
+            Терапия, микроскопная эндодонтия, хирургия, ортодонтия и имплантация работают в одной связке. Никаких лишних процедур. Сначала КТ, 3D-сканирование Primescan и спокойный разбор вариантов, затем последовательные этапы лечения.
+          </p>
+          <div class="opening__actions">
+            <a class="btn btn--primary" href="#ledger">Смотреть прайс и собрать план</a>
+            <a class="btn btn--outline" href="#visit">Записаться на диагностику</a>
+          </div>
+
+          <div class="opening__ledger-strip">
+            <div>
+              <span class="fact-cell__label">От метро пешком</span>
+              <span class="fact-cell__value">м. Электрозаводская, 10 мин (830 м)</span>
+            </div>
+            <div>
+              <span class="fact-cell__label">Цифровая диагностика</span>
+              <span class="fact-cell__value">КТ, Primescan и 3Shape без слепков</span>
+            </div>
+            <div>
+              <span class="fact-cell__label">Имплантация</span>
+              <span class="fact-cell__value">Osstem, BEGO, Straumann, Nobel, Astra</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="opening__visual reveal-block">
+          <div class="opening__frame">
+            <img
+              class="opening__photo"
+              src="assets/img/hero-clinic.jpg"
+              alt="Специалист стоматологии Синергия+Стом в фирменной форме с диагностическим зеркалом"
+              width="405"
+              height="521"
+              fetchpriority="high"
+            >
+          </div>
+          <div class="opening__note">
+            <div class="opening__note-row">
+              <span class="opening__note-key">Первичный приём терапевта</span>
+              <span class="opening__note-val">4 010 ₽</span>
+            </div>
+            <div class="opening__note-row">
+              <span class="opening__note-key">КТ двух челюстей</span>
+              <span class="opening__note-val">5 000 ₽</span>
+            </div>
+            <div class="opening__note-row">
+              <span class="opening__note-key">3D-сканирование зубных дуг</span>
+              <span class="opening__note-val">5 200 ₽</span>
+            </div>
+            <a class="opening__note-link" href="#ledger">
+              Открыть весь прайс-лист и расчёт
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="directions" id="directions">
+      <div class="wrap directions__layout">
+        <div class="directions__aside reveal-block">
+          <span class="section-kicker">Клинические задачи</span>
+          <h2 class="section-title">Шесть профильных направлений под одной крышей</h2>
+          <p class="section-lead">
+            Когда ортопед, хирург и терапевт ведут карту пациента совместно, конструкция служит дольше, а число визитов сокращается.
+          </p>
+          <div class="opinion-box">
+            <h3 class="opinion-box__title">Второе мнение врача</h3>
+            <p class="opinion-box__text">
+              Приходите с готовым КТ или планом из другой клиники. Спокойно перепроверим диагноз, объясним альтернативы без критики коллег и покажем точный бюджет каждого сценария.
+            </p>
+            <a class="opinion-box__link" href="#visit">
+              Запросить разбор снимка
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="directions__list">
+          <article class="dir-card dir-card--wide reveal-block">
+            <div class="dir-card__head">
+              <span class="dir-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v18M5 8h14M7 13h10M9 18h6"/>
+                </svg>
+              </span>
+              <span class="dir-card__price">от 63 915 ₽</span>
+            </div>
+            <h3 class="dir-card__title">Имплантация и костная пластика</h3>
+            <p class="dir-card__text">
+              Восстановление одного зуба, одномоментная установка по показаниям и полная реабилитация на имплантах Osstem, BEGO, Straumann, Nobel Biocare и Astra Tech. Закрытый и открытый синус-лифтинг, работа с мягкими тканями.
+            </p>
+            <a class="dir-card__action" href="#ledger" data-jump-cat="implant">
+              Смотреть цены на имплантацию
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="dir-card reveal-block">
+            <div class="dir-card__head">
+              <span class="dir-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>
+                </svg>
+              </span>
+              <span class="dir-card__price">от 5 980 ₽</span>
+            </div>
+            <h3 class="dir-card__title">Терапия и каналы под микроскопом</h3>
+            <p class="dir-card__text">
+              Лечение начального кариеса методом Icon без сверления, сложные реставрации, перелечивание каналов и сохранение зубов при пульпите и периодонтите.
+            </p>
+            <a class="dir-card__action" href="#ledger" data-jump-cat="therapy">
+              Перейти к разделу терапии
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="dir-card reveal-block">
+            <div class="dir-card__head">
+              <span class="dir-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8"/><path d="M9 12h6"/>
+                </svg>
+              </span>
+              <span class="dir-card__price">от 38 640 ₽</span>
+            </div>
+            <h3 class="dir-card__title">Виниры E-max и ортопедия</h3>
+            <p class="dir-card__text">
+              Полевошпатные и керамические виниры E-max, безметалловые и циркониевые коронки с предварительным фотопротоколом и примеркой формы улыбки.
+            </p>
+            <a class="dir-card__action" href="#ledger" data-jump-cat="ortho_prosthetics">
+              Открыть ортопедию и виниры
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="dir-card reveal-block">
+            <div class="dir-card__head">
+              <span class="dir-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="6" width="18" height="12" rx="3"/><path d="M8 12h8"/>
+                </svg>
+              </span>
+              <span class="dir-card__price">от 123 211 ₽</span>
+            </div>
+            <h3 class="dir-card__title">Ортодонтия: брекеты и элайнеры</h3>
+            <p class="dir-card__text">
+              Исправление прикуса с цифровым моделированием на сканерах 3Shape и Primescan. Металлические, керамические, самолигирующие системы и прозрачные элайнеры.
+            </p>
+            <a class="dir-card__action" href="#ledger" data-jump-cat="orthodontics">
+              Смотреть ортодонтию
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="dir-card reveal-block">
+            <div class="dir-card__head">
+              <span class="dir-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.5 5.5 21l2-7.8L2 9h7l3-7z"/>
+                </svg>
+              </span>
+              <span class="dir-card__price">от 3 011 ₽</span>
+            </div>
+            <h3 class="dir-card__title">Гигиена Air Flow и отбеливание</h3>
+            <p class="dir-card__text">
+              Профессиональная гигиена на аппарате Air Flow Prophylaxis Master под увеличением, чистка при брекетах, лазерное отбеливание Wiser и Philips Zoom 4.
+            </p>
+            <a class="dir-card__action" href="#ledger" data-jump-cat="hygiene">
+              Посмотреть гигиену и Zoom 4
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ledger" id="ledger">
+      <div class="wrap">
+        <div class="ledger__header reveal-block">
+          <div>
+            <span class="section-kicker">Актуальный прайс-лист</span>
+            <h2 class="section-title">Цены по разделам и быстрый расчёт визита</h2>
+            <p class="section-lead">
+              Отбирайте нужные позиции прямо из прайса, чтобы сразу видеть ориентир по бюджету и передать список администратору при записи.
+            </p>
+          </div>
+          <div class="ledger__search-wrap">
+            <label class="ledger__search-label" for="price-search">Поиск по услуге или системе</label>
+            <div class="search-box">
+              <svg class="search-box__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+              </svg>
+              <input
+                class="search-box__input"
+                id="price-search"
+                type="search"
+                autocomplete="off"
+                placeholder="Поиск: имплант, винир, Zoom, КТ, кариес..."
+              >
+              <button class="search-box__clear" id="price-search-clear" type="button" aria-label="Очистить поиск" hidden>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="ledger__status" id="price-search-status" role="status" aria-live="polite" hidden></p>
+
+        <div class="ledger__tabs" role="tablist" aria-label="Категории прайс-листа">
+          <button class="cat-tab" type="button" role="tab" aria-selected="true" data-cat="popular">Ключевые позиции</button>
+          <button class="cat-tab" type="button" role="tab" aria-selected="false" data-cat="consult">Приём и КТ</button>
+          <button class="cat-tab" type="button" role="tab" aria-selected="false" data-cat="hygiene">Гигиена и отбеливание</button>
+          <button class="cat-tab" type="button" role="tab" aria-selected="false" data-cat="therapy">Кариес и каналы</button>
+          <button class="cat-tab" type="button" role="tab" aria-selected="false" data-cat="implant">Имплантация</button>
+          <button class="cat-tab" type="button" role="tab" aria-selected="false" data-cat="ortho_prosthetics">Виниры и коронки</button>
+          <button class="cat-tab" type="button" role="tab" aria-selected="false" data-cat="orthodontics">Ортодонтия</button>
+          <button class="cat-tab" type="button" role="tab" aria-selected="false" data-cat="surgery">Хирургия и пластика</button>
+          <button class="cat-tab" type="button" role="tab" aria-selected="false" data-cat="all">Весь прайс</button>
+        </div>
+
+        <div class="ledger__grid">
+          <div class="price-list" id="price-list">
+            <div class="price-row" data-id="c-therapist" data-cat="consult" data-popular="true" data-cat-label="Первичный приём" data-name="Консультация стоматолога-терапевта" data-tags="осмотр первичный приём терапевт" data-price="4010" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Первичный приём</span>
+                <p class="price-row__name">Консультация терапевта</p>
+              </div>
+              <span class="price-row__sum">4 010 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="c-orthodont" data-cat="consult" data-cat-label="Первичный приём" data-name="Консультация ортодонта" data-tags="прикус брекеты элайнеры" data-price="4175" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Первичный приём</span>
+                <p class="price-row__name">Консультация ортодонта</p>
+              </div>
+              <span class="price-row__sum">4 175 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="c-orthoped" data-cat="consult" data-cat-label="Первичный приём" data-name="Консультация ортопеда" data-tags="коронки виниры протезирование першина" data-price="7198" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Первичный приём</span>
+                <p class="price-row__name">Консультация ортопеда</p>
+              </div>
+              <span class="price-row__sum">7 198 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="c-surgeon" data-cat="consult" data-cat-label="Первичный приём" data-name="Консультация хирурга-имплантолога" data-tags="хирург имплантация удаление" data-price="7970" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Первичный приём</span>
+                <p class="price-row__name">Консультация хирурга</p>
+              </div>
+              <span class="price-row__sum">7 970 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="d-kt1" data-cat="consult" data-cat-label="Диагностика" data-name="КТ 1 сегмент" data-tags="томография снимок диагностика" data-price="2500" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Диагностика</span>
+                <p class="price-row__name">КТ 1 сегмент</p>
+              </div>
+              <span class="price-row__sum">2 500 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="d-kt2" data-cat="consult" data-popular="true" data-cat-label="Диагностика" data-name="КТ 2 челюсти" data-tags="компьютерная томография диагностика" data-price="5000" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Диагностика</span>
+                <p class="price-row__name">КТ 2 челюсти</p>
+              </div>
+              <span class="price-row__sum">5 000 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="d-scan" data-cat="consult" data-popular="true" data-cat-label="Диагностика" data-name="3D-сканирование обеих зубных дуг (3Shape)" data-tags="сканер primescan 3shape слепки цифровая модель" data-price="5200" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Диагностика</span>
+                <p class="price-row__name">3D-сканирование обеих зубных дуг (3Shape)</p>
+              </div>
+              <span class="price-row__sum">5 200 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="d-xray" data-cat="consult" data-cat-label="Диагностика" data-name="Прицельный снимок" data-tags="рентген снимок зуба" data-price="1518" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Диагностика</span>
+                <p class="price-row__name">Прицельный снимок</p>
+              </div>
+              <span class="price-row__sum">1 518 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="h-airflow-pro" data-cat="hygiene" data-popular="true" data-cat-label="Гигиена" data-name="Профессиональная гигиена Air Flow Prophylaxis Master" data-tags="чистка налёт камень профилактика" data-price="14295" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Профессиональная гигиена</span>
+                <p class="price-row__name">Профессиональная гигиена Air Flow Prophylaxis Master</p>
+              </div>
+              <span class="price-row__sum">14 295 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="h-airflow-1" data-cat="hygiene" data-cat-label="Гигиена" data-name="Профессиональная гигиена Air Flow (1 челюсть)" data-tags="чистка эмаль налёт" data-price="3011" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Профессиональная гигиена</span>
+                <p class="price-row__name">Профессиональная гигиена Air Flow (1 челюсть)</p>
+              </div>
+              <span class="price-row__sum">3 011 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="h-braces" data-cat="hygiene" data-cat-label="Гигиена" data-name="Гигиена при ношении брекет-системы" data-tags="чистка брекеты ортодонтия" data-price="9532" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Профессиональная гигиена</span>
+                <p class="price-row__name">Гигиена при ношении брекет-системы (каждые 3–4 месяца)</p>
+              </div>
+              <span class="price-row__sum">9 532 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="h-zoom4" data-cat="hygiene" data-cat-label="Отбеливание" data-name="Отбеливание Philips Zoom 4" data-tags="осветление эмали зум" data-price="52498" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Отбеливание</span>
+                <p class="price-row__name">Отбеливание Zoom-4</p>
+              </div>
+              <span class="price-row__sum">52 498 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="h-laser-whiten" data-cat="hygiene" data-cat-label="Отбеливание" data-name="Лазерное отбеливание (Wiser Doctor Smile)" data-tags="лазер wiser отбеливание" data-price="26401" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Отбеливание</span>
+                <p class="price-row__name">Лазерное отбеливание (Wiser Doctor Smile)</p>
+              </div>
+              <span class="price-row__sum">26 401 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="h-home-whiten" data-cat="hygiene" data-cat-label="Отбеливание" data-name="Домашнее капповое отбеливание" data-tags="каппа отбеливание дома" data-price="19355" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Отбеливание</span>
+                <p class="price-row__name">Домашнее капповое отбеливание</p>
+              </div>
+              <span class="price-row__sum">19 355 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="t-icon" data-cat="therapy" data-cat-label="Лечение кариеса" data-name="Лечение кариеса начальной стадии (Icon Infiltrant)" data-tags="айкон без сверления пятно кариес" data-price="5980" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Лечение кариеса</span>
+                <p class="price-row__name">Лечение кариеса начальной стадии (Icon Infiltrant)</p>
+              </div>
+              <span class="price-row__sum">от 5 980 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="t-caries" data-cat="therapy" data-popular="true" data-cat-label="Лечение кариеса" data-name="Лечение поверхностного и среднего кариеса" data-tags="пломба терапия кариес" data-price="8584" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Лечение кариеса</span>
+                <p class="price-row__name">Лечение поверхностного / среднего кариеса</p>
+              </div>
+              <span class="price-row__sum">8 584 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="t-contact" data-cat="therapy" data-cat-label="Лечение кариеса" data-name="Восстановление контактного пункта (кариес II–III класс)" data-tags="реставрация пломба контакт" data-price="12637" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Лечение кариеса</span>
+                <p class="price-row__name">Восстановление контактного пункта (кариес II–III класс)</p>
+              </div>
+              <span class="price-row__sum">от 12 637 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="t-pulp1" data-cat="therapy" data-cat-label="Эндодонтия" data-name="Лечение однокорневого пульпита" data-tags="каналы нерв микроскоп пульпит" data-price="11000" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Каналы и пульпит</span>
+                <p class="price-row__name">Лечение однокорневого пульпита</p>
+              </div>
+              <span class="price-row__sum">от 11 000 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="t-pulp2" data-cat="therapy" data-cat-label="Эндодонтия" data-name="Лечение двухкорневого пульпита" data-tags="каналы микроскоп пульпит" data-price="19500" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Каналы и пульпит</span>
+                <p class="price-row__name">Лечение двухкорневого пульпита</p>
+              </div>
+              <span class="price-row__sum">от 19 500 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="t-pulp3" data-cat="therapy" data-cat-label="Эндодонтия" data-name="Лечение трёхкорневого пульпита" data-tags="каналы микроскоп пульпит" data-price="25500" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Каналы и пульпит</span>
+                <p class="price-row__name">Лечение трёхкорневого пульпита</p>
+              </div>
+              <span class="price-row__sum">от 25 500 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="t-perio3" data-cat="therapy" data-cat-label="Эндодонтия" data-name="Лечение трёхкорневого периодонтита" data-tags="каналы киста периодонтит микроскоп" data-price="30000" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Каналы и периодонтит</span>
+                <p class="price-row__name">Лечение трёхкорневого периодонтита</p>
+              </div>
+              <span class="price-row__sum">от 30 000 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="i-osstem" data-cat="implant" data-popular="true" data-cat-label="Имплантация" data-name="Установка импланта Osstem" data-tags="имплант осстем корея" data-price="63915" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Имплантация</span>
+                <p class="price-row__name">Имплантация Osstem</p>
+              </div>
+              <span class="price-row__sum">от 63 915 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="i-bego-straumann" data-cat="implant" data-popular="true" data-cat-label="Имплантация" data-name="Установка импланта BEGO или Straumann" data-tags="имплант штрауман бего швейцария германия" data-price="99998" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Имплантация</span>
+                <p class="price-row__name">Имплантация BEGO или Straumann</p>
+              </div>
+              <span class="price-row__sum">от 99 998 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="i-nobel-astra" data-cat="implant" data-cat-label="Имплантация" data-name="Установка импланта Nobel Biocare или Astra Tech" data-tags="имплант нобель астра швеция" data-price="138404" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Имплантация</span>
+                <p class="price-row__name">Имплантация Nobel или Astra Tech</p>
+              </div>
+              <span class="price-row__sum">от 138 404 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="i-former" data-cat="implant" data-cat-label="Имплантация" data-name="Установка формирователя десны Osstem" data-tags="формирователь второй этап имплант" data-price="12663" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Второй этап имплантации</span>
+                <p class="price-row__name">Установка формирователя Osstem</p>
+              </div>
+              <span class="price-row__sum">от 12 663 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="i-crown-zirc" data-cat="implant" data-cat-label="Коронки на имплантах" data-name="Безметалловая коронка на импланте (цирконий / E-max)" data-tags="коронка имплант цирконий емакс" data-price="117024" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Коронки на имплантах</span>
+                <p class="price-row__name">Безметалловая коронка на импланте (цирконий / E-max)</p>
+              </div>
+              <span class="price-row__sum">от 117 024 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="p-veneer-comp" data-cat="ortho_prosthetics" data-cat-label="Виниры" data-name="Прямая эстетическая реставрация (альтернатива виниру)" data-tags="реставрация винир композит" data-price="19620" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Виниры и эстетика</span>
+                <p class="price-row__name">Прямая эстетическая реставрация (альтернатива виниру)</p>
+              </div>
+              <span class="price-row__sum">от 19 620 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="p-veneer-emax" data-cat="ortho_prosthetics" data-popular="true" data-cat-label="Виниры" data-name="Керамический винир E-max" data-tags="виниры керамика емакс эстетика улыбка" data-price="60986" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Виниры и эстетика</span>
+                <p class="price-row__name">Керамический винир E-max</p>
+              </div>
+              <span class="price-row__sum">от 60 986 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="p-crown-temp" data-cat="ortho_prosthetics" data-cat-label="Коронки" data-name="Временная коронка" data-tags="коронка ортопедия протезирование" data-price="3694" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Коронки</span>
+                <p class="price-row__name">Временная коронка</p>
+              </div>
+              <span class="price-row__sum">от 3 694 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="p-crown-mk" data-cat="ortho_prosthetics" data-cat-label="Коронки" data-name="Постоянная коронка (металлокерамика)" data-tags="коронка металлокерамика ортопедия" data-price="38640" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Коронки</span>
+                <p class="price-row__name">Постоянная коронка (металлическая / металлокерамика)</p>
+              </div>
+              <span class="price-row__sum">38 640 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="p-crown-zirc" data-cat="ortho_prosthetics" data-popular="true" data-cat-label="Коронки" data-name="Безметалловая коронка" data-tags="коронка цирконий керамика безметалловая" data-price="55000" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Коронки</span>
+                <p class="price-row__name">Безметалловые коронки</p>
+              </div>
+              <span class="price-row__sum">от 55 000 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="o-metal" data-cat="orthodontics" data-cat-label="Ортодонтия" data-name="Металлическая брекет-система (1 челюсть)" data-tags="брекеты прикус ортодонт" data-price="123211" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Ортодонтия</span>
+                <p class="price-row__name">Лечение на металлической брекет-системе (1 челюсть)</p>
+              </div>
+              <span class="price-row__sum">от 123 211 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="o-ceram" data-cat="orthodontics" data-cat-label="Ортодонтия" data-name="Керамическая / сапфировая брекет-система" data-tags="брекеты сапфир керамика прикус" data-price="179504" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Ортодонтия</span>
+                <p class="price-row__name">Лечение на керамической / сапфировой брекет-системе</p>
+              </div>
+              <span class="price-row__sum">от 179 504 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="o-aligners" data-cat="orthodontics" data-popular="true" data-cat-label="Ортодонтия" data-name="Лечение на элайнерах" data-tags="элайнеры каппы прикус прозрачные" data-price="261855" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Ортодонтия</span>
+                <p class="price-row__name">Лечение на элайнерах</p>
+              </div>
+              <span class="price-row__sum">от 261 855 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="o-retainer" data-cat="orthodontics" data-cat-label="Ортодонтия" data-name="Ретенционная каппа (1 челюсть)" data-tags="ретейнер каппа после брекетов" data-price="11613" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Ортодонтия</span>
+                <p class="price-row__name">Изготовление ретенционной каппы (1 челюсть)</p>
+              </div>
+              <span class="price-row__sum">от 11 613 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="s-extr1" data-cat="surgery" data-cat-label="Хирургия" data-name="Удаление постоянного однокорневого зуба" data-tags="удаление хирург зуб" data-price="5566" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Удаление зубов</span>
+                <p class="price-row__name">Удаление постоянного однокорневого зуба</p>
+              </div>
+              <span class="price-row__sum">5 566 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="s-extr-hard" data-cat="surgery" data-cat-label="Хирургия" data-name="Сложное удаление с разъединением корней" data-tags="удаление сложное зуб мудрости хирург" data-price="13500" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Удаление зубов</span>
+                <p class="price-row__name">Сложное удаление с разъединением корней зуба</p>
+              </div>
+              <span class="price-row__sum">13 500 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="s-wisdom" data-cat="surgery" data-cat-label="Хирургия" data-name="Удаление ретинированного или дистопированного зуба" data-tags="зуб мудрости восьмерка ретинированный" data-price="19273" data-from="false">
+              <div class="price-row__info">
+                <span class="price-row__cat">Удаление зубов</span>
+                <p class="price-row__name">Удаление непрорезавшегося или дистопированного зуба</p>
+              </div>
+              <span class="price-row__sum">19 273 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="s-sinus-c" data-cat="surgery" data-cat-label="Костная пластика" data-name="Закрытый синус-лифтинг" data-tags="костная пластика синус лифтинг имплантация" data-price="46805" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Костная пластика</span>
+                <p class="price-row__name">Закрытый синус-лифтинг</p>
+              </div>
+              <span class="price-row__sum">от 46 805 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="s-sinus-o" data-cat="surgery" data-cat-label="Костная пластика" data-name="Открытый синус-лифтинг" data-tags="костная пластика синус лифтинг" data-price="70840" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Костная пластика</span>
+                <p class="price-row__name">Открытый синус-лифтинг</p>
+              </div>
+              <span class="price-row__sum">от 70 840 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="price-row" data-id="s-gingivo" data-cat="surgery" data-cat-label="Пластика десны" data-name="Гингивопластика" data-tags="десна рецессия пластика пародонтология" data-price="7603" data-from="true">
+              <div class="price-row__info">
+                <span class="price-row__cat">Мягкотканая пластика</span>
+                <p class="price-row__name">Гингивопластика</p>
+              </div>
+              <span class="price-row__sum">от 7 603 ₽</span>
+              <button class="price-row__pick" type="button" aria-pressed="false">+ В расчёт</button>
+            </div>
+
+            <div class="ledger__empty" id="price-empty" hidden>
+              <p class="ledger__empty-title">Подходящие строки не нашлись</p>
+              <p>Попробуйте другое слово (например, «имплант», «винир» или «КТ») либо сбросьте фильтр, чтобы увидеть весь прайс.</p>
+              <button class="btn btn--outline" id="price-reset-btn" type="button">Показать все услуги</button>
+            </div>
+          </div>
+
+          <aside class="plan-box" aria-label="Ориентировочный расчёт визита">
+            <h3 class="plan-box__title">Ориентир вашего визита</h3>
+            <p class="plan-box__hint" id="plan-hint">
+              Нажмите «+ В расчёт» напротив нужных процедур слева — соберём предварительную смету и передадим её в форму записи.
+            </p>
+            <ul class="plan-box__items" id="plan-items"></ul>
+            <div class="plan-box__total">
+              <span class="plan-box__total-label">Ориентировочно</span>
+              <span class="plan-box__total-val" id="plan-total">0 ₽</span>
+            </div>
+            <div class="plan-box__actions">
+              <button class="btn btn--primary" id="plan-transfer" type="button">Перенести в запись</button>
+              <button class="btn btn--ghost-light" id="plan-clear" type="button" hidden>Очистить список</button>
+            </div>
+            <p class="plan-box__footnote">
+              Цены не являются публичной офертой. Точный план и объём работ врач рассчитывает после очного осмотра и снимков.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-band" id="team">
+      <div class="wrap">
+        <div class="founder-split reveal-block">
+          <div class="founder-split__media">
+            <img
+              class="founder-split__img"
+              src="assets/img/doc-pershina.jpg"
+              alt="Першина Татьяна Львовна — основатель, генеральный директор и стоматолог-ортопед клиники Синергия+Стом"
+              width="645"
+              height="829"
+              loading="lazy"
+            >
+          </div>
+          <div>
+            <span class="section-kicker">Принцип клиники</span>
+            <blockquote class="founder-split__quote">
+              «Мы не спорим с пациентом и не навязываем лишнее — гибко выстраиваем лечение вокруг вашей реальной задачи и бюджета.»
+            </blockquote>
+            <p class="founder-split__text">
+              В клинике Першиной врачи разных профилей согласуют каждый этап заранее. Когда человек приходит после неудачного лечения в другом месте, мы не обсуждаем ошибки коллег, а ищем самый надёжный путь исправить ситуацию.
+            </p>
+            <div class="founder-split__meta">
+              <div>
+                <span class="founder-split__name">Першина Татьяна Львовна</span>
+                <span class="founder-split__role">Основатель, генеральный директор, врач стоматолог-ортопед</span>
+              </div>
+              <button class="btn btn--dark" type="button" data-book-doctor="Першина Татьяна Львовна">Записаться к Татьяне Львовне</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-head reveal-block">
+          <div>
+            <span class="section-kicker">Практикующие специалисты</span>
+            <h2 class="section-title">Врачи клиники Синергия+Стом</h2>
+          </div>
+          <p class="section-lead">Выберите специалиста — его имя сразу подставится в форму записи.</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="doc-card reveal-block">
+            <div class="doc-card__photo-wrap">
+              <img class="doc-card__photo" src="assets/img/doc-spirin.jpg" alt="Спирин Вячеслав Викторович — врач стоматолог-хирург" width="645" height="829" loading="lazy">
+            </div>
+            <div class="doc-card__body">
+              <span class="doc-card__spec">Хирургия и имплантация</span>
+              <h3 class="doc-card__name">Спирин Вячеслав Викторович</h3>
+              <p class="doc-card__focus">Врач стоматолог-хирург. Сложные удаления, имплантация, костная и мягкотканая пластика.</p>
+              <button class="doc-card__btn" type="button" data-book-doctor="Спирин Вячеслав Викторович">Записаться к врачу</button>
+            </div>
+          </article>
+
+          <article class="doc-card reveal-block">
+            <div class="doc-card__photo-wrap">
+              <img class="doc-card__photo" src="assets/img/doc-shefer.jpg" alt="Шефер Линда Евгеньевна — врач стоматолог-ортодонт" width="645" height="829" loading="lazy">
+            </div>
+            <div class="doc-card__body">
+              <span class="doc-card__spec">Ортодонтия</span>
+              <h3 class="doc-card__name">Шефер Линда Евгеньевна</h3>
+              <p class="doc-card__focus">Врач стоматолог-ортодонт. Исправление прикуса на брекет-системах и прозрачных элайнерах.</p>
+              <button class="doc-card__btn" type="button" data-book-doctor="Шефер Линда Евгеньевна">Записаться к врачу</button>
+            </div>
+          </article>
+
+          <article class="doc-card reveal-block">
+            <div class="doc-card__photo-wrap">
+              <img class="doc-card__photo" src="assets/img/doc-ogurczova.jpg" alt="Огурцова Полина Геннадьевна — врач стоматолог-хирург" width="645" height="829" loading="lazy">
+            </div>
+            <div class="doc-card__body">
+              <span class="doc-card__spec">Хирургия</span>
+              <h3 class="doc-card__name">Огурцова Полина Геннадьевна</h3>
+              <p class="doc-card__focus">Врач стоматолог-хирург. Атравматичное удаление зубов мудрости, подготовка к имплантации.</p>
+              <button class="doc-card__btn" type="button" data-book-doctor="Огурцова Полина Геннадьевна">Записаться к врачу</button>
+            </div>
+          </article>
+
+          <article class="doc-card reveal-block">
+            <div class="doc-card__photo-wrap">
+              <img class="doc-card__photo" src="assets/img/doc-moshhenkova.jpg" alt="Мощенкова Вероника Андреевна — врач стоматолог-ортопед-терапевт" width="645" height="829" loading="lazy">
+            </div>
+            <div class="doc-card__body">
+              <span class="doc-card__spec">Ортопедия и терапия</span>
+              <h3 class="doc-card__name">Мощенкова Вероника Андреевна</h3>
+              <p class="doc-card__focus">Врач стоматолог-ортопед-терапевт. Керамические вкладки, коронки E-max и эстетические реставрации.</p>
+              <button class="doc-card__btn" type="button" data-book-doctor="Мощенкова Вероника Андреевна">Записаться к врачу</button>
+            </div>
+          </article>
+
+          <article class="doc-card reveal-block">
+            <div class="doc-card__photo-wrap">
+              <img class="doc-card__photo" src="assets/img/doc-lopatina.jpg" alt="Лопатина Олеся Дмитриевна — врач стоматолог-терапевт-эндодонтист" width="645" height="829" loading="lazy">
+            </div>
+            <div class="doc-card__body">
+              <span class="doc-card__spec">Терапия и микроскоп</span>
+              <h3 class="doc-card__name">Лопатина Олеся Дмитриевна</h3>
+              <p class="doc-card__focus">Врач стоматолог-терапевт-эндодонтист. Лечение и перелечивание корневых каналов под микроскопом.</p>
+              <button class="doc-card__btn" type="button" data-book-doctor="Лопатина Олеся Дмитриевна">Записаться к врачу</button>
+            </div>
+          </article>
+
+          <article class="doc-card reveal-block">
+            <div class="doc-card__photo-wrap">
+              <img class="doc-card__photo" src="assets/img/doc-gasanaliev.jpg" alt="Гасаналиев Асад Гасаналиевич — врач стоматолог-терапевт-эндодонтист" width="645" height="829" loading="lazy">
+            </div>
+            <div class="doc-card__body">
+              <span class="doc-card__spec">Терапия и эндодонтия</span>
+              <h3 class="doc-card__name">Гасаналиев Асад Гасаналиевич</h3>
+              <p class="doc-card__focus">Врач стоматолог-терапевт-эндодонтист. Восстановление сложных зубов, эндодонтическая реабилитация.</p>
+              <button class="doc-card__btn" type="button" data-book-doctor="Гасаналиев Асад Гасаналиевич">Записаться к врачу</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cases-band" id="cases">
+      <div class="wrap">
+        <div class="cases-head reveal-block">
+          <div>
+            <span class="section-kicker">Фотопротокол клиники</span>
+            <h2 class="section-title">Реальные клинические работы до и после</h2>
+          </div>
+          <p class="section-lead">
+            Переключайте кадр на каждой карточке, чтобы сравнить исходную ситуацию и финальный результат без ретуши.
+          </p>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card reveal-block" data-view="after">
+            <div class="case-card__stage">
+              <img class="case-card__img case-card__img--before" src="assets/img/case-before-1.jpg" alt="Исходная ситуация пациентки Юлии до завершения имплантации" width="650" height="351" loading="lazy">
+              <img class="case-card__img case-card__img--after" src="assets/img/case-after-1.jpg" alt="Результат реабилитации пациентки Юлии после планирования в Синергия+Стом" width="650" height="351" loading="lazy">
+              <span class="case-card__badge">После лечения</span>
+            </div>
+            <div class="case-card__body">
+              <div class="case-card__controls" role="group" aria-label="Сравнение фото до и после">
+                <button class="case-toggle" type="button" data-mode="before" aria-pressed="false">До лечения</button>
+                <button class="case-toggle" type="button" data-mode="after" aria-pressed="true">После лечения</button>
+              </div>
+              <h3 class="case-card__title">История Юлии: реабилитация после другой клиники</h3>
+              <p class="case-card__desc">Пациентка обратилась на этапе имплантации. После КТ, ТРГ и МРТ команда согласовала единый ортопедический и хирургический план.</p>
+            </div>
+          </article>
+
+          <article class="case-card reveal-block" data-view="after">
+            <div class="case-card__stage">
+              <img class="case-card__img case-card__img--before" src="assets/img/case-before-2.jpg" alt="Состояние эмали до санации и отбеливания" width="650" height="351" loading="lazy">
+              <img class="case-card__img case-card__img--after" src="assets/img/case-after-2.jpg" alt="Оттенок эмали после клинического отбеливания перед протезированием" width="650" height="351" loading="lazy">
+              <span class="case-card__badge">После лечения</span>
+            </div>
+            <div class="case-card__body">
+              <div class="case-card__controls" role="group" aria-label="Сравнение фото до и после">
+                <button class="case-toggle" type="button" data-mode="before" aria-pressed="false">До лечения</button>
+                <button class="case-toggle" type="button" data-mode="after" aria-pressed="true">После лечения</button>
+              </div>
+              <h3 class="case-card__title">Санация, имплантация и отбеливание</h3>
+              <p class="case-card__desc">Перед установкой постоянных конструкций провели терапевтическую подготовку, восстановили отсутствующие зубы и выровняли оттенок эмали.</p>
+            </div>
+          </article>
+
+          <article class="case-card reveal-block" data-view="after">
+            <div class="case-card__stage">
+              <img class="case-card__img case-card__img--before" src="assets/img/case-before-3.jpg" alt="Фронтальная группа зубов со старыми пломбами до установки виниров" width="650" height="351" loading="lazy">
+              <img class="case-card__img case-card__img--after" src="assets/img/case-after-3.jpg" alt="Обновлённая линия улыбки пациентки Анны после протезирования винирами" width="650" height="351" loading="lazy">
+              <span class="case-card__badge">После лечения</span>
+            </div>
+            <div class="case-card__body">
+              <div class="case-card__controls" role="group" aria-label="Сравнение фото до и после">
+                <button class="case-toggle" type="button" data-mode="before" aria-pressed="false">До лечения</button>
+                <button class="case-toggle" type="button" data-mode="after" aria-pressed="true">После лечения</button>
+              </div>
+              <h3 class="case-card__title">История Анны: виниры во фронтальной зоне</h3>
+              <p class="case-card__desc">Заменили старые пломбы, изменившие оттенок, и вернули передним зубам естественную прозрачность режущего края и ровную форму.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-band" id="protocols">
+      <div class="wrap">
+        <div class="reveal-block">
+          <span class="section-kicker">Оснащение кабинетов</span>
+          <h2 class="section-title">Оборудование, которое экономит визиты и бережёт ткани</h2>
+          <p class="section-lead">
+            Используем цифровую диагностику вместо слепочной массы и работаем под оптическим увеличением даже на профессиональной гигиене.
+          </p>
+        </div>
+
+        <div class="tech-layout">
+          <div class="tech-list">
+            <article class="tech-item reveal-block">
+              <span class="tech-item__code">01 / 3D-сканирование</span>
+              <h3 class="tech-item__title">Dentsply Sirona Primescan и 3Shape</h3>
+              <p class="tech-item__text">Два интраоральных сканера снимают точную цифровую модель челюстей за пару минут без слепков — для точной посадки коронок, капп и виниров.</p>
+            </article>
+
+            <article class="tech-item reveal-block">
+              <span class="tech-item__code">02 / Диодный лазер</span>
+              <h3 class="tech-item__title">DOCTOR SMILE WISER Revolution</h3>
+              <p class="tech-item__text">Применяем при обработке корневых каналов, коррекции десны, операциях имплантации, в пародонтологии и для щадящего лазерного отбеливания.</p>
+            </article>
+
+            <article class="tech-item reveal-block">
+              <span class="tech-item__code">03 / Увеличение</span>
+              <h3 class="tech-item__title">Работа под микроскопом</h3>
+              <p class="tech-item__text">Оптическое увеличение позволяет видеть микротрещины и дополнительные каналы, а пломбы, вкладки и коронки прилегают с высокой точностью.</p>
+            </article>
+
+            <article class="tech-item reveal-block">
+              <span class="tech-item__code">04 / Визуальный контроль</span>
+              <h3 class="tech-item__title">Фотопротокол и примерка улыбки</h3>
+              <p class="tech-item__text">Фиксируем этапы до и после, делаем 3D-моделировку для тотальных работ и даём примерить форму будущих виниров прямо в полости рта.</p>
+            </article>
+          </div>
+
+          <div class="faq-panel reveal-block">
+            <h3 class="faq-panel__title">Частые вопросы перед первым визитом</h3>
+            <div class="acc-list">
+              <div class="acc-item">
+                <h4 class="acc-item__heading">
+                  <button class="acc-trigger" type="button" aria-expanded="true" aria-controls="acc-1">
+                    <span>Можно ли прийти со своим снимком КТ из другой клиники?</span>
+                    <svg class="acc-trigger__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M12 5v14M5 12h14"/>
+                    </svg>
+                  </button>
+                </h4>
+                <div class="acc-body" id="acc-1" data-open="true">
+                  <div class="acc-body__inner">
+                    <p class="acc-body__text">Да, возьмите диск или флешку со снимком на консультацию. Врач откроет исследование, проверит диагноз и объяснит, какие варианты лечения возможны в вашем случае.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <h4 class="acc-item__heading">
+                  <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="acc-2">
+                    <span>Как найти клинику в ЖК «Резиденция Архитекторов»?</span>
+                    <svg class="acc-trigger__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M12 5v14M5 12h14"/>
+                    </svg>
+                  </button>
+                </h4>
+                <div class="acc-body" id="acc-2" data-open="false">
+                  <div class="acc-body__inner">
+                    <p class="acc-body__text">Адрес: г. Москва, Большая Почтовая, д. 28, корп. 6. От метро Электрозаводская идти около 10 минут (830 м). Ориентир на фасаде — вывеска «СТОМАТОЛОГИЯ» с оранжевым флажком.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <h4 class="acc-item__heading">
+                  <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="acc-3">
+                    <span>Когда фиксируется точная стоимость лечения?</span>
+                    <svg class="acc-trigger__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M12 5v14M5 12h14"/>
+                    </svg>
+                  </button>
+                </h4>
+                <div class="acc-body" id="acc-3" data-open="false">
+                  <div class="acc-body__inner">
+                    <p class="acc-body__text">После очного осмотра и диагностики врач составляет письменный поэтапный план с ценами по каждой процедуре. Вы утверждаете этапы до начала лечения.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <h4 class="acc-item__heading">
+                  <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="acc-4">
+                    <span>Работаете ли вы в выходные и вечером после работы?</span>
+                    <svg class="acc-trigger__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M12 5v14M5 12h14"/>
+                    </svg>
+                  </button>
+                </h4>
+                <div class="acc-body" id="acc-4" data-open="false">
+                  <div class="acc-body__inner">
+                    <p class="acc-body__text">Клиника открыта ежедневно с понедельника по воскресенье с 9:00 до 21:00. При записи можно сразу отметить утреннее, дневное или вечернее окно.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-band" id="visit">
+      <div class="wrap visit-grid">
+        <div class="visit-info reveal-block">
+          <div>
+            <span class="section-kicker">Контакты и запись</span>
+            <h2 class="section-title">Приезжайте на Большую Почтовую или напишите администратору</h2>
+            <p class="section-lead">
+              Работаем без выходных до 21:00. Отвечаем по телефону, в Telegram, WhatsApp и по электронной почте клиники.
+            </p>
+          </div>
+
+          <div class="address-card">
+            <div class="address-row">
+              <span class="address-row__label">Адрес клиники</span>
+              <span class="address-row__val">г. Москва, Большая Почтовая, д. 28, корп. 6</span>
+              <span class="address-row__sub">м. Электрозаводская · 10 минут пешком (830 м) · ЖК «Резиденция Архитекторов», вывеска «СТОМАТОЛОГИЯ» с оранжевым флажком</span>
+            </div>
+
+            <div class="address-row">
+              <span class="address-row__label">Режим работы</span>
+              <span class="address-row__val">Пн–Вс: 9:00–21:00</span>
+            </div>
+
+            <div class="address-row">
+              <span class="address-row__label">Телефоны и почта</span>
+              <span class="address-row__val address-phones">
+                <a class="address-phones__link" href="tel:+74951656069">+7 (495) 165-60-69</a>
+                <a class="address-phones__link" href="tel:+79854542352">+7 (985) 454-23-52</a>
+              </span>
+              <span class="address-row__sub"><a href="mailto:synergy-dental15@yandex.ru">synergy-dental15@yandex.ru</a></span>
+            </div>
+          </div>
+
+          <div class="direct-links">
+            <a class="direct-chip" href="https://yandex.ru/maps/213/moscow/?ll=37.699168%2C55.779071&mode=routes&rtext=~55.779046%2C37.699318&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D76316919320&z=20.4" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Построить маршрут
+            </a>
+            <a class="direct-chip" href="https://t.me/SynergyStom" target="_blank" rel="noopener noreferrer">Telegram клиники</a>
+            <a class="direct-chip" href="https://wa.me/79854542352" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="direct-chip" href="https://prodoctorov.ru/moskva/lpu/116038-sinergiyastom/" target="_blank" rel="noopener noreferrer">ПроДокторов</a>
+          </div>
+        </div>
+
+        <div class="booking-card reveal-block">
+          <h3 class="booking-card__title">Подобрать окно приёма</h3>
+          <p class="booking-card__sub">Укажите направление и удобное время — подготовим готовое сообщение напрямую администратору «Синергия+Стом».</p>
+
+          <form class="booking-form" id="visit-form" action="#visit" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label class="field__label" for="visit-name">Ваше имя</label>
+                <input class="field__control" id="visit-name" name="name" type="text" autocomplete="name" placeholder="Например, Ольга" required>
+              </div>
+              <div class="field">
+                <label class="field__label" for="visit-phone">Телефон для связи</label>
+                <input class="field__control" id="visit-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label class="field__label" for="visit-direction">Направление визита</label>
+                <select class="field__control" id="visit-direction" name="direction">
+                  <option value="Первичная консультация и КТ">Первичная консультация и КТ</option>
+                  <option value="Второе мнение по плану лечения">Второе мнение по плану лечения</option>
+                  <option value="Имплантация и костная пластика">Имплантация и костная пластика</option>
+                  <option value="Лечение зубов под микроскопом">Лечение зубов под микроскопом</option>
+                  <option value="Виниры E-max и протезирование">Виниры E-max и протезирование</option>
+                  <option value="Ортодонтия (брекеты / элайнеры)">Ортодонтия (брекеты / элайнеры)</option>
+                  <option value="Профессиональная гигиена / Zoom 4">Профессиональная гигиена / Zoom 4</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field__label" for="visit-doctor">Предпочтительный врач</label>
+                <select class="field__control" id="visit-doctor" name="doctor">
+                  <option value="По рекомендации администратора">По рекомендации администратора</option>
+                  <option value="Першина Татьяна Львовна">Першина Татьяна Львовна (ортопед)</option>
+                  <option value="Спирин Вячеслав Викторович">Спирин Вячеслав Викторович (хирург)</option>
+                  <option value="Шефер Линда Евгеньевна">Шефер Линда Евгеньевна (ортодонт)</option>
+                  <option value="Огурцова Полина Геннадьевна">Огурцова Полина Геннадьевна (хирург)</option>
+                  <option value="Мощенкова Вероника Андреевна">Мощенкова Вероника Андреевна (ортопед-терапевт)</option>
+                  <option value="Лопатина Олеся Дмитриевна">Лопатина Олеся Дмитриевна (эндодонтист)</option>
+                  <option value="Гасаналиев Асад Гасаналиевич">Гасаналиев Асад Гасаналиевич (эндодонтист)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field__label">Удобное окно</span>
+              <input type="hidden" id="visit-time" name="time" value="Утро 9:00–13:00">
+              <div class="time-pills" role="group" aria-label="Удобное время визита">
+                <button class="time-pill" type="button" data-time="Утро 9:00–13:00" aria-pressed="true">Утро 9:00–13:00</button>
+                <button class="time-pill" type="button" data-time="День 13:00–17:00" aria-pressed="false">День 13:00–17:00</button>
+                <button class="time-pill" type="button" data-time="Вечер 17:00–21:00" aria-pressed="false">Вечер 17:00–21:00</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="visit-comment">Пожелания или выбранные позиции из прайса</label>
+              <textarea class="field__control field__control--area" id="visit-comment" name="comment" placeholder="Можно оставить пустым или добавить позиции кнопкой «Перенести в запись» из прайса выше"></textarea>
+            </div>
+
+            <button class="btn btn--primary" type="submit">Подготовить запись на приём</button>
+
+            <div class="form-feedback" id="visit-feedback" role="status" aria-live="polite" hidden></div>
+
+            <p class="form-note">
+              Передача сообщения идёт напрямую на официальные каналы клиники «Синергия+Стом» (WhatsApp, Telegram или почту synergy-dental15@yandex.ru).
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="site-foot__top">
+        <div>
+          <p class="site-foot__brand">Синергия+Стом</p>
+          <p class="site-foot__text">
+            ООО «КЛИНИКА ПЕРШИНОЙ» · ИНН 9701269782 · ОГРН 1237700879481.<br>
+            Лицензия на медицинскую деятельность от 14 августа 2024 г. № Л041-01137-77/01345799.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="site-foot__title">Разделы</h4>
+          <ul class="site-foot__list">
+            <li><a href="#directions">Направления лечения</a></li>
+            <li><a href="#ledger">Прайс-лист и расчёт</a></li>
+            <li><a href="#team">Врачи клиники</a></li>
+            <li><a href="#cases">Примеры работ</a></li>
+            <li><a href="#protocols">Оборудование</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="site-foot__title">Связь с клиникой</h4>
+          <ul class="site-foot__list">
+            <li><a href="tel:+74951656069">+7 (495) 165-60-69</a></li>
+            <li><a href="tel:+79854542352">+7 (985) 454-23-52</a></li>
+            <li><a href="mailto:synergy-dental15@yandex.ru">synergy-dental15@yandex.ru</a></li>
+            <li><a href="https://t.me/SynergyStom" target="_blank" rel="noopener noreferrer">Telegram @SynergyStom</a></li>
+            <li><a href="https://vk.com/synergystom" target="_blank" rel="noopener noreferrer">ВКонтакте</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-foot__bottom">
+        <span>© 2026 «Синергия+Стом» · г. Москва, Большая Почтовая, д. 28, корп. 6</span>
+        <span>Демонстрационная концепция обновлённого сайта на открытых данных клиники. Цены не являются публичной офертой.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
